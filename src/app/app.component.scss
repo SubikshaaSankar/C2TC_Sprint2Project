@@ -1,0 +1,52 @@
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.admin-form {
+  background: #f2f2f2;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+
+  label {
+    width: 120px;
+    font-weight: 600;
+  }
+
+  input {
+    flex: 1;
+    padding: 5px;
+  }
+}
+
+.actions {
+  margin-top: 10px;
+
+  button {
+    margin-right: 8px;
+    padding: 6px 12px;
+    cursor: pointer;
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+  }
+
+  th {
+    background-color: #e0e0e0;
+  }
+}
